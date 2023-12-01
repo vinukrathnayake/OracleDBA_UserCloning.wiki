@@ -1,11 +1,6 @@
-User Creation, privileges and permission cloning script for Oracle Databases
-
-***
+_User Creation, privileges and permission cloning script for Oracle Databases_
 
 ## How to use
-
-***
-
 
 1. Save script on database.
 
